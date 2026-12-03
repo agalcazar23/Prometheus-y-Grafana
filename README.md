@@ -14,7 +14,7 @@
 
 [5.-Estresando al servidor](5.md)
 
-6.- Creación de consultas personalizadas y diseño de nuevos paneles.
+[6.- Creación de consultas personalizadas y diseño de nuevos paneles.](6.md)
 
 7.- Alertas con gmail.
 
