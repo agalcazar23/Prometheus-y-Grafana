@@ -16,6 +16,6 @@
 
 [6.- Creación de consultas personalizadas y diseño de nuevos paneles.](6.md)
 
-7.- Alertas con gmail.
+[7.- Alertas con gmail.](7.md)
 
 8.- Tarea: Monitorización de bases de datos mariadb
